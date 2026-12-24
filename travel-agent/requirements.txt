@@ -1,8 +1,0 @@
-# Python 3.10+. Install once:  pip install -r requirements.txt
-fastapi>=0.115,<1
-uvicorn>=0.30,<1
-langchain>=1.6,<2
-langgraph>=1.3,<2
-langchain-groq>=1.2,<2
-# Only for the laptop fallback (a Llama model through Ollama): remove the # below, then pip install again.
-# langchain-ollama>=1.2,<2
